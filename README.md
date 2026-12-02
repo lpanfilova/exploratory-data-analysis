@@ -8,13 +8,13 @@ Exploratory data analysis, preprocessing, clustering, anomaly detection, feature
 - **Dataset:** [Kaggle — Credit Risk](https://www.kaggle.com/datasets/laotse/credit-risk-dataset)
 - **Task:** Tabular classification
 - **Notebook:** [credit_risk.ipynb](./credit_risk.ipynb)
-- **YouTube Walkthrough:** TBD
+- **YouTube Walkthrough:** [Credit Risk](https://youtu.be/Nl5ThEy1khc?si=i0nLjOioA3NM3IER)
 
 ### UCI Air Quality
 - **Dataset:** [Kaggle — Air Quality](https://www.kaggle.com/datasets/fedesoriano/air-quality-data-set)
 - **Task:** Time-series regression with chronological splitting
 - **Notebook:** [air_quality.ipynb](./air_quality.ipynb)
-- **YouTube Walkthrough:** TBD
+- **YouTube Walkthrough:** [Air Quality](https://youtu.be/IQi3c16mT4s?si=Pd2iY7xpWTG83fRp)
 
 ## Part 2 — Agentic EDA
 
@@ -22,4 +22,4 @@ Use Databricks Genie Code to perform EDA through natural-language prompts, gener
 
 - **Dataset:** [Credit Risk](https://www.kaggle.com/datasets/laotse/credit-risk-dataset)
 - **Notebook:** [agentic_eda.ipynb](./agentic_eda.ipynb)
-- **YouTube Walkthrough:** TBD
+- **YouTube Walkthrough:** [Agentic EDA](https://youtu.be/dseF2GF27ok?si=yKrP_NfVr36--uz6)
