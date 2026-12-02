@@ -21,5 +21,5 @@ Exploratory data analysis, preprocessing, clustering, anomaly detection, feature
 Use Databricks Genie Code to perform EDA through natural-language prompts, generate and execute code, visualize data, and review findings.
 
 - **Dataset:** [Credit Risk](https://www.kaggle.com/datasets/laotse/credit-risk-dataset)
-- **Notebook:** [agentic_eda.ipynb](./agentic_eda.ipynb) (planned)
+- **Notebook:** [agentic_eda.ipynb](./agentic_eda.ipynb)
 - **YouTube Walkthrough:** TBD
